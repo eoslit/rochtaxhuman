@@ -62,12 +62,12 @@ export default function LoginPage() {
   }
 
   // Login social (descomenta cuando configures OAuth en Supabase Dashboard)
-  const signInWith = async (provider) => {
-    await supabase.auth.signInWithOAuth({
-      provider,
-      options: { redirectTo: `${window.location.origin}/` },
-    })
-  }
+  // const signInWith = async (provider) => {
+  //   await supabase.auth.signInWithOAuth({
+  //     provider,
+  //     options: { redirectTo: `${window.location.origin}/` },
+  //   })
+  // }
 
   if (step === 'otp') {
     return (
@@ -121,7 +121,7 @@ export default function LoginPage() {
         <p style={s.sub}>Crea una cuenta o inicia sesión.</p>
 
         {/* Social login — actívalos en Supabase Dashboard → Authentication → Providers */}
-        {[
+        {/* {[
           { provider: 'google',   label: 'GMAIL',    icon: '🔴' },
           { provider: 'linkedin', label: 'LINKEDIN',  icon: '🔵' },
           { provider: 'facebook', label: 'FACEBOOK', icon: '🔷' },
@@ -130,7 +130,7 @@ export default function LoginPage() {
             <span style={{ fontWeight: 600, letterSpacing: 0.5 }}>{icon} {label}</span>
             <span>›</span>
           </button>
-        ))}
+        ))} */}
 
         <div style={s.divider}>o</div>
 
